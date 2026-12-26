@@ -1,0 +1,24 @@
+CopyFREE License V1.0 - 2026 im-lemon
+
+The original owner (The "author") is legible to discuss certain terms, upon agreement,
+specify these terms to avoid further confusion among other distributors.
+
+(You are to specify agreed terms with said author in a note or in your distributed version's REAMDE.)
+
+
+Any included file (documentation, README included) in the program (referring to the repository / software as a whole, including files as aforementioned) are to be freely, copied, distributed or archived. A person holding a copy of this software ("The user") is to apply these
+rules upon their copy of this software:
+
+
+You are to always distribute this software freely and not lock any included file or program
+behind a paywall if the original software is free.
+
+You are to always give credit where needed to the aforementioned author.
+You are expected to abide by the author's views on certain tools like AI.
+
+You are expected to include some mention of the original program, for example
+including it in your version's name or in the README.
+
+THE SOFTWARE IS PROVIDED AS IS WITHOUT WARRANTY OF ANY KIND EXCEPT IF SPECIFIED SO BY 
+THE DISTRIBUTOR OR AUTHOR OF THE PROJECT. YOU ARE TO IMPOSE THESE RULES UPON YOUR PROJECT OR
+REPOSITORY IF THE REPO HAS BEEN LICENSED UNDER THIS LICENSE OR ANY MODIFIED VERSION OF THIS LICENSE UNLESS SPECIFIED OTHERWISE.
